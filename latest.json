@@ -1,8 +1,8 @@
 {
-  "version": "0.10.25",
-  "tag": "v0.10.25",
-  "asset": "GaleriaPremium_Update_v0.10.25.zip",
+  "version": "0.10.26",
+  "tag": "v0.10.26",
+  "asset": "GaleriaPremium_Update_v0.10.26.zip",
   "repo": "LuissMaker/GALERIA-PREMIUM-RELEASES",
-  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.25/GaleriaPremium_Update_v0.10.25.zip",
-  "notes": "Galería Premium v0.10.25  - Visor dinámico reconstruido según la referencia: recuadro común, imagen cuadrada, columna de información compacta y tres tarjetas horizontales a la derecha. - Proporciones y alineación ajustadas al ancho de la ventana; tamaños configurable desde el engranaje. - Botón Ficha de publicación limitado a la columna central; acciones Carpeta, Caption y PSD en una fila. Copiar ruta mediante clic derecho en Carpeta. - Cuadrícula de Recientes centrada y alineada con el panel, hasta cinco columnas. - Conserva navegación entre mesas, portadas 360 compatibles, caché y ficha de publicación compacta de la versión anterior. - Pruebas de geometría y navegación antes de publicar."
+  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.26/GaleriaPremium_Update_v0.10.26.zip",
+  "notes": "Galería Premium v0.10.26  Restauración de la versión 0.10.22, anterior al rediseño del visor dinámico, solicitada por el usuario. Se recupera su código y distribución originales. El número de versión aumenta únicamente para permitir la instalación mediante el actualizador automático.  Galería Premium v0.10.22  - Nueva ficha de publicación inspirada en Pinterest: imagen grande, esquinas redondeadas, acciones arriba, descripción y comentarios, redes y navegación de mesas. - Recientes: tarjetas de mayor tamaño y mejor aprovechamiento de espacio. - Panorámicas: portadas estáticas en perspectiva, detección ampliada e icono 360° suministrado por el usuario. - Se elimina el visor interactivo 360°. El formato de portada se puede dejar automático o ajustar manualmente. - Se conserva la agrupación de mesas, la carga en segundo plano y el actualizador con reintentos."
 }
