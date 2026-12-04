@@ -1,8 +1,8 @@
 {
-  "version": "0.10.23",
-  "tag": "v0.10.23",
-  "asset": "GaleriaPremium_Update_v0.10.23.zip",
+  "version": "0.10.24",
+  "tag": "v0.10.24",
+  "asset": "GaleriaPremium_Update_v0.10.24.zip",
   "repo": "LuissMaker/GALERIA-PREMIUM-RELEASES",
-  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.23/GaleriaPremium_Update_v0.10.23.zip",
-  "notes": "Galería Premium v0.10.23  - Nuevo visor dinámico de Recientes: portada cuadrada, descripción, comentario, acciones rápidas, ficha de publicación y lista lateral de proyectos. - Selecciona cualquier tarjeta para cambiar el proyecto destacado sin reconstruir la cuadrícula. - Ajustes de tamaño del visor, animaciones, tres a cinco proyectos secundarios y navegación entre mesas PSD. - Miniaturas cuadradas responsivas con esquinas redondeadas, sin deformar los originales. - Botón 360° siempre visible en Recientes: alterna entre portada normal y panorámica, guarda el modo por archivo y reutiliza la caché. - Detección panorámica más conservadora para evitar falsos positivos en imágenes normales. - Se mantienen la ficha de publicación estilo Pinterest, la agrupación PSD y el actualizador resiliente."
+  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.24/GaleriaPremium_Update_v0.10.24.zip",
+  "notes": "Galería Premium v0.10.24  - El icono 360° solo aparece en imágenes compatibles; conserva el interruptor directo. - Las portadas panorámicas ocupan un recuadro cuadrado un 20% menor que las normales. - Visor dinámico compacto y centrado: panel común con separador, lista lateral y acciones de tamaño controlado. - Ficha de publicación compacta: texto ajustado a contenido, redes siempre visibles y navegación permanente debajo de la imagen. - Las exportaciones de mesas agrupadas aparecen en la misma ficha; si faltan exportaciones se intenta mostrar las mesas reales del PSD. - Pruebas automáticas de proporciones, detección panorámica, navegación y visibilidad de controles antes de publicar."
 }
