@@ -1,8 +1,8 @@
 {
-  "version": "0.10.22",
-  "tag": "v0.10.22",
-  "asset": "GaleriaPremium_Update_v0.10.22.zip",
+  "version": "0.10.23",
+  "tag": "v0.10.23",
+  "asset": "GaleriaPremium_Update_v0.10.23.zip",
   "repo": "LuissMaker/GALERIA-PREMIUM-RELEASES",
-  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.22/GaleriaPremium_Update_v0.10.22.zip",
-  "notes": "Galería Premium v0.10.22  - Nueva ficha de publicación inspirada en Pinterest: imagen grande, esquinas redondeadas, acciones arriba, descripción y comentarios, redes y navegación de mesas. - Recientes: tarjetas de mayor tamaño y mejor aprovechamiento de espacio. - Panorámicas: portadas estáticas en perspectiva, detección ampliada e icono 360° suministrado por el usuario. - Se elimina el visor interactivo 360°. El formato de portada se puede dejar automático o ajustar manualmente. - Se conserva la agrupación de mesas, la carga en segundo plano y el actualizador con reintentos."
+  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.23/GaleriaPremium_Update_v0.10.23.zip",
+  "notes": "Galería Premium v0.10.23  - Nuevo visor dinámico de Recientes: portada cuadrada, descripción, comentario, acciones rápidas, ficha de publicación y lista lateral de proyectos. - Selecciona cualquier tarjeta para cambiar el proyecto destacado sin reconstruir la cuadrícula. - Ajustes de tamaño del visor, animaciones, tres a cinco proyectos secundarios y navegación entre mesas PSD. - Miniaturas cuadradas responsivas con esquinas redondeadas, sin deformar los originales. - Botón 360° siempre visible en Recientes: alterna entre portada normal y panorámica, guarda el modo por archivo y reutiliza la caché. - Detección panorámica más conservadora para evitar falsos positivos en imágenes normales. - Se mantienen la ficha de publicación estilo Pinterest, la agrupación PSD y el actualizador resiliente."
 }
