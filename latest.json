@@ -1,8 +1,8 @@
 {
-  "version": "0.10.26",
-  "tag": "v0.10.26",
-  "asset": "GaleriaPremium_Update_v0.10.26.zip",
+  "version": "0.10.27",
+  "tag": "v0.10.27",
+  "asset": "GaleriaPremium_Update_v0.10.27.zip",
   "repo": "LuissMaker/GALERIA-PREMIUM-RELEASES",
-  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.26/GaleriaPremium_Update_v0.10.26.zip",
-  "notes": "Galería Premium v0.10.26  Restauración de la versión 0.10.22, anterior al rediseño del visor dinámico, solicitada por el usuario. Se recupera su código y distribución originales. El número de versión aumenta únicamente para permitir la instalación mediante el actualizador automático.  Galería Premium v0.10.22  - Nueva ficha de publicación inspirada en Pinterest: imagen grande, esquinas redondeadas, acciones arriba, descripción y comentarios, redes y navegación de mesas. - Recientes: tarjetas de mayor tamaño y mejor aprovechamiento de espacio. - Panorámicas: portadas estáticas en perspectiva, detección ampliada e icono 360° suministrado por el usuario. - Se elimina el visor interactivo 360°. El formato de portada se puede dejar automático o ajustar manualmente. - Se conserva la agrupación de mesas, la carga en segundo plano y el actualizador con reintentos."
+  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.27/GaleriaPremium_Update_v0.10.27.zip",
+  "notes": "Galería Premium v0.10.27  - Ficha de publicación compacta inspirada en Pinterest: miniaturas, flechas y puntos sincronizados, título, descripción y comentarios ajustados al contenido, botones consistentes y redes fijas. - Clic único para abrir la ficha desde Recientes y la galería de proyectos. - Navegación entre imágenes del proyecto destacado sin reconstruir el visor. - Portadas panorámicas cuadradas dentro del recuadro existente, sin deformación. - Agrupación de exportaciones __MESA con espacios y distintos nombres PSD; navegación conjunta sin borrar originales. - Se conserva la distribución del visor dinámico, el ancho de Recientes, las tarjetas normales y el actualizador de v0.10.26. - Las redes conservan su selección de exportaciones mediante un menú desplegable por red."
 }
