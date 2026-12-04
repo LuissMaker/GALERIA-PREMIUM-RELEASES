@@ -1,8 +1,8 @@
 {
-  "version": "0.10.20",
-  "tag": "v0.10.20",
-  "asset": "GaleriaPremium_Update_v0.10.20.zip",
+  "version": "0.10.21",
+  "tag": "v0.10.21",
+  "asset": "GaleriaPremium_Update_v0.10.21.zip",
   "repo": "LuissMaker/GALERIA-PREMIUM-RELEASES",
-  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.20/GaleriaPremium_Update_v0.10.20.zip",
-  "notes": "Galería Premium v0.10.20  - Miniaturas a resolución reducida y caché invalidada por cambios del archivo. - Recientes carga vistas previas y conteos de mesas en segundo plano. - Panorámicas 360°: detección automática o manual, portada en perspectiva y visor interactivo con zoom y pantalla completa. - Agrupación conservadora de exportaciones __MESA junto a su proyecto PSD y acceso a las mesas desde el menú contextual. - Control de caché incluye miniaturas de proyectos. - Se conservan los archivos originales y el sistema de actualizaciones."
+  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.21/GaleriaPremium_Update_v0.10.21.zip",
+  "notes": "Galería Premium v0.10.21  - Actualizador con cinco intentos de descarga y reanudación HTTP cuando el servidor lo permite. - Tiempo de espera de lectura ampliado a 180 segundos. - Validación de tamaño e integridad del ZIP antes de instalar. - Conserva todas las mejoras de v0.10.20 (360°, miniaturas, Recientes y agrupación de mesas)."
 }
