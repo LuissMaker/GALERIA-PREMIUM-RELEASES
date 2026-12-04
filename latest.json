@@ -1,8 +1,8 @@
 {
-  "version": "0.10.27",
-  "tag": "v0.10.27",
-  "asset": "GaleriaPremium_Update_v0.10.27.zip",
+  "version": "0.10.28",
+  "tag": "v0.10.28",
+  "asset": "GaleriaPremium_Update_v0.10.28.zip",
   "repo": "LuissMaker/GALERIA-PREMIUM-RELEASES",
-  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.27/GaleriaPremium_Update_v0.10.27.zip",
-  "notes": "Galería Premium v0.10.27  - Ficha de publicación compacta inspirada en Pinterest: miniaturas, flechas y puntos sincronizados, título, descripción y comentarios ajustados al contenido, botones consistentes y redes fijas. - Clic único para abrir la ficha desde Recientes y la galería de proyectos. - Navegación entre imágenes del proyecto destacado sin reconstruir el visor. - Portadas panorámicas cuadradas dentro del recuadro existente, sin deformación. - Agrupación de exportaciones __MESA con espacios y distintos nombres PSD; navegación conjunta sin borrar originales. - Se conserva la distribución del visor dinámico, el ancho de Recientes, las tarjetas normales y el actualizador de v0.10.26. - Las redes conservan su selección de exportaciones mediante un menú desplegable por red."
+  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.28/GaleriaPremium_Update_v0.10.28.zip",
+  "notes": "Galería Premium v0.10.28  - Flechas originales de Biblioteca visual en fichas y visor dinámico, sin círculos y con sombra sutil. - Indicadores persistentes y sincronizados al navegar; miniaturas desplazables horizontalmente con la rueda, sin botones adicionales. - Ocultar de Recientes y restaurar proyectos desde el engranaje, por perfil, sin eliminar archivos ni cambiar estado de borrador. - Ficha de Biblioteca visual con el mismo estilo, proporciones, miniaturas y navegación de Proyectos; conserva edición de texto, guardado, copia y variantes asociadas. - Biblioteca visual siempre muestra imágenes normales, sin proyección 360; detección automática más conservadora en Proyectos y caché separada. - Conserva la distribución del visor dinámico, tarjetas y agrupación de mesas de v0.10.27. - Pruebas automáticas de navegación repetida, ocultación reversible y separación de panorámicas."
 }
