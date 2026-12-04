@@ -1,8 +1,8 @@
 {
-  "version": "0.10.21",
-  "tag": "v0.10.21",
-  "asset": "GaleriaPremium_Update_v0.10.21.zip",
+  "version": "0.10.22",
+  "tag": "v0.10.22",
+  "asset": "GaleriaPremium_Update_v0.10.22.zip",
   "repo": "LuissMaker/GALERIA-PREMIUM-RELEASES",
-  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.21/GaleriaPremium_Update_v0.10.21.zip",
-  "notes": "Galería Premium v0.10.21  - Actualizador con cinco intentos de descarga y reanudación HTTP cuando el servidor lo permite. - Tiempo de espera de lectura ampliado a 180 segundos. - Validación de tamaño e integridad del ZIP antes de instalar. - Conserva todas las mejoras de v0.10.20 (360°, miniaturas, Recientes y agrupación de mesas)."
+  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.22/GaleriaPremium_Update_v0.10.22.zip",
+  "notes": "Galería Premium v0.10.22  - Nueva ficha de publicación inspirada en Pinterest: imagen grande, esquinas redondeadas, acciones arriba, descripción y comentarios, redes y navegación de mesas. - Recientes: tarjetas de mayor tamaño y mejor aprovechamiento de espacio. - Panorámicas: portadas estáticas en perspectiva, detección ampliada e icono 360° suministrado por el usuario. - Se elimina el visor interactivo 360°. El formato de portada se puede dejar automático o ajustar manualmente. - Se conserva la agrupación de mesas, la carga en segundo plano y el actualizador con reintentos."
 }
