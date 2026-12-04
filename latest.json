@@ -1,8 +1,8 @@
 {
-  "version": "0.10.24",
-  "tag": "v0.10.24",
-  "asset": "GaleriaPremium_Update_v0.10.24.zip",
+  "version": "0.10.25",
+  "tag": "v0.10.25",
+  "asset": "GaleriaPremium_Update_v0.10.25.zip",
   "repo": "LuissMaker/GALERIA-PREMIUM-RELEASES",
-  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.24/GaleriaPremium_Update_v0.10.24.zip",
-  "notes": "Galería Premium v0.10.24  - El icono 360° solo aparece en imágenes compatibles; conserva el interruptor directo. - Las portadas panorámicas ocupan un recuadro cuadrado un 20% menor que las normales. - Visor dinámico compacto y centrado: panel común con separador, lista lateral y acciones de tamaño controlado. - Ficha de publicación compacta: texto ajustado a contenido, redes siempre visibles y navegación permanente debajo de la imagen. - Las exportaciones de mesas agrupadas aparecen en la misma ficha; si faltan exportaciones se intenta mostrar las mesas reales del PSD. - Pruebas automáticas de proporciones, detección panorámica, navegación y visibilidad de controles antes de publicar."
+  "download": "https://github.com/LuissMaker/GALERIA-PREMIUM-RELEASES/releases/download/v0.10.25/GaleriaPremium_Update_v0.10.25.zip",
+  "notes": "Galería Premium v0.10.25  - Visor dinámico reconstruido según la referencia: recuadro común, imagen cuadrada, columna de información compacta y tres tarjetas horizontales a la derecha. - Proporciones y alineación ajustadas al ancho de la ventana; tamaños configurable desde el engranaje. - Botón Ficha de publicación limitado a la columna central; acciones Carpeta, Caption y PSD en una fila. Copiar ruta mediante clic derecho en Carpeta. - Cuadrícula de Recientes centrada y alineada con el panel, hasta cinco columnas. - Conserva navegación entre mesas, portadas 360 compatibles, caché y ficha de publicación compacta de la versión anterior. - Pruebas de geometría y navegación antes de publicar."
 }
